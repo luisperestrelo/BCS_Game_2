@@ -34,6 +34,7 @@ public class PlayerController : MonoBehaviour
     {
         Debug.Log("Jump pressed");
 
+        //atm  works even if not grounded
         _rigidbody2D.AddForce(jumpForce * Vector2.up, ForceMode2D.Impulse);
         
     }
