@@ -4,6 +4,7 @@ using UnityEngine.InputSystem;
 public class PlayerController : MonoBehaviour
 {
     [SerializeField] private float torqueAmount = 10f;
+    [SerializeField] private float jumpForce = 5f;
 
     private float _rotationInput;
     
@@ -27,6 +28,13 @@ public class PlayerController : MonoBehaviour
     private void OnRotate(InputValue value)
     {
         _rotationInput = value.Get<float>();
+    }
+
+    private void OnJump(InputValue value)
+    {
+        Debug.Log("Jump pressed");
+
+        _rigidbody2D.AddForce(jumpForce * Vector2.up, ForceMode2D.Impulse);
         
     }
 }
