@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6812324633430668875}
   - component: {fileID: 2110268914811390121}
+  - component: {fileID: 2118322065417474025}
   m_Layer: 0
   m_Name: Finish Line
   m_TagString: Untagged
@@ -32,6 +33,7 @@ Transform:
   m_Children:
   - {fileID: 5825244226848681469}
   - {fileID: 8237858746332033946}
+  - {fileID: 7737612675081902925}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &2110268914811390121
@@ -46,6 +48,54 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cc91c85b98f3d48438e5017e59ce88e6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FinishLine
+  _finishDelay: 2
+  _celebrationEffect: {fileID: 8724819378792134047}
+--- !u!61 &2118322065417474025
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1670004898433646858}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 28.58107}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1, y: 78.72922}
+  m_EdgeRadius: 0
 --- !u!1 &5904692781409591657
 GameObject:
   m_ObjectHideFlags: 0
@@ -228,3 +278,578 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1001 &1437371274494754977
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 6812324633430668875}
+    m_Modifications:
+    - target: {fileID: 1589969682196430978, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: m_Name
+      value: MyFinishEffect
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: lengthInSec
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: VelocityModule.enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: ClampVelocityModule.dampen
+      value: 0.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: ClampVelocityModule.enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_BurstCount
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: ClampVelocityModule.y.scalar
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: ClampVelocityModule.z.scalar
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: InitialModule.maxNumParticles
+      value: 1300
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: ClampVelocityModule.separateAxis
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: ClampVelocityModule.x.minMaxState
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: ClampVelocityModule.y.minMaxState
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: ClampVelocityModule.z.minMaxState
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: InitialModule.gravityModifier.scalar
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[0].time
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].time
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].time
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].time
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[0].cycleCount
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].cycleCount
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].cycleCount
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].cycleCount
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].probability
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].probability
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].probability
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[0].repeatInterval
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].repeatInterval
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].repeatInterval
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].repeatInterval
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[0].countCurve.scalar
+      value: 400
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.scalar
+      value: 120
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.scalar
+      value: 65
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.scalar
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: ClampVelocityModule.y.maxCurve.m_Curve.Array.data[1].value
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.minScalar
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.minScalar
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.minScalar
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: ClampVelocityModule.y.maxCurve.m_Curve.Array.data[0].inSlope
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: ClampVelocityModule.y.maxCurve.m_Curve.Array.data[1].inSlope
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[0].countCurve.minMaxState
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: ClampVelocityModule.y.maxCurve.m_Curve.Array.data[0].inWeight
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: ClampVelocityModule.y.maxCurve.m_Curve.Array.data[0].outSlope
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: ClampVelocityModule.y.maxCurve.m_Curve.Array.data[1].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: ClampVelocityModule.y.maxCurve.m_Curve.Array.data[1].outSlope
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: ClampVelocityModule.y.maxCurve.m_Curve.Array.data[0].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: ClampVelocityModule.y.maxCurve.m_Curve.Array.data[1].outWeight
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: ClampVelocityModule.y.maxCurve.m_Curve.Array.data[0].tangentMode
+      value: 34
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: ClampVelocityModule.y.maxCurve.m_Curve.Array.data[1].tangentMode
+      value: 34
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.maxCurve.m_PreInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.minCurve.m_PreInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.maxCurve.m_PreInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.minCurve.m_PreInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.maxCurve.m_PreInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.minCurve.m_PreInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.maxCurve.m_PostInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.minCurve.m_PostInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.maxCurve.m_PostInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.minCurve.m_PostInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.maxCurve.m_PostInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.minCurve.m_PostInfinity
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.maxCurve.m_RotationOrder
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.minCurve.m_RotationOrder
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.maxCurve.m_RotationOrder
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.minCurve.m_RotationOrder
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.maxCurve.m_RotationOrder
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.minCurve.m_RotationOrder
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.maxCurve.m_Curve.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.minCurve.m_Curve.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.maxCurve.m_Curve.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.minCurve.m_Curve.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.maxCurve.m_Curve.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.minCurve.m_Curve.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[0].countCurve.maxCurve.m_Curve.Array.data[1].time
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.maxCurve.m_Curve.Array.data[1].time
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.minCurve.m_Curve.Array.data[1].time
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.maxCurve.m_Curve.Array.data[1].time
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.minCurve.m_Curve.Array.data[1].time
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.maxCurve.m_Curve.Array.data[1].time
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.minCurve.m_Curve.Array.data[1].time
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[0].countCurve.maxCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[0].countCurve.maxCurve.m_Curve.Array.data[1].value
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.maxCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.maxCurve.m_Curve.Array.data[1].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.minCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.minCurve.m_Curve.Array.data[1].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.maxCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.maxCurve.m_Curve.Array.data[1].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.minCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.minCurve.m_Curve.Array.data[1].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.maxCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.maxCurve.m_Curve.Array.data[1].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.minCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.minCurve.m_Curve.Array.data[1].value
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[0].countCurve.maxCurve.m_Curve.Array.data[0].inSlope
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[0].countCurve.maxCurve.m_Curve.Array.data[1].inSlope
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[0].countCurve.maxCurve.m_Curve.Array.data[0].inWeight
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[0].countCurve.maxCurve.m_Curve.Array.data[0].outSlope
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[0].countCurve.maxCurve.m_Curve.Array.data[1].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[0].countCurve.maxCurve.m_Curve.Array.data[1].outSlope
+      value: -1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.maxCurve.m_Curve.Array.data[0].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.maxCurve.m_Curve.Array.data[1].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.minCurve.m_Curve.Array.data[0].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.minCurve.m_Curve.Array.data[1].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.maxCurve.m_Curve.Array.data[0].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.maxCurve.m_Curve.Array.data[1].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.minCurve.m_Curve.Array.data[0].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.minCurve.m_Curve.Array.data[1].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.maxCurve.m_Curve.Array.data[0].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.maxCurve.m_Curve.Array.data[1].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.minCurve.m_Curve.Array.data[0].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.minCurve.m_Curve.Array.data[1].inWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[0].countCurve.maxCurve.m_Curve.Array.data[0].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[0].countCurve.maxCurve.m_Curve.Array.data[1].outWeight
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.maxCurve.m_Curve.Array.data[0].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.maxCurve.m_Curve.Array.data[1].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.minCurve.m_Curve.Array.data[0].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[1].countCurve.minCurve.m_Curve.Array.data[1].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.maxCurve.m_Curve.Array.data[0].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.maxCurve.m_Curve.Array.data[1].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.minCurve.m_Curve.Array.data[0].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[2].countCurve.minCurve.m_Curve.Array.data[1].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.maxCurve.m_Curve.Array.data[0].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.maxCurve.m_Curve.Array.data[1].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.minCurve.m_Curve.Array.data[0].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[3].countCurve.minCurve.m_Curve.Array.data[1].outWeight
+      value: 0.33333334
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[0].countCurve.maxCurve.m_Curve.Array.data[0].tangentMode
+      value: 34
+      objectReference: {fileID: 0}
+    - target: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: EmissionModule.m_Bursts.Array.data[0].countCurve.maxCurve.m_Curve.Array.data[1].tangentMode
+      value: 34
+      objectReference: {fileID: 0}
+    - target: {fileID: 8688310321733786604, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8688310321733786604, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -10.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8688310321733786604, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8688310321733786604, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 8688310321733786604, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: 8688310321733786604, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8688310321733786604, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8688310321733786604, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: 8688310321733786604, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8688310321733786604, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+--- !u!4 &7737612675081902925 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8688310321733786604, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+  m_PrefabInstance: {fileID: 1437371274494754977}
+  m_PrefabAsset: {fileID: 0}
+--- !u!198 &8724819378792134047 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 7702942553334953278, guid: 383b20d97bea9d849b44d3519c5e9c4a, type: 3}
+  m_PrefabInstance: {fileID: 1437371274494754977}
+  m_PrefabAsset: {fileID: 0}
