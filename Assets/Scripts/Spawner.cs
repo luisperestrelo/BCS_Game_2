@@ -49,6 +49,13 @@ public class Spawner : MonoBehaviour
             hit = Physics2D.Raycast(transform.position, -Vector2.up);
             spawnPosition.y = hit.point.y;
             safetyCounter++; // wouldn't work for an infinite runner, but I can deal with that later
+            /*
+             Not gonna waste time, but I think if it were an infinite runner, I could apply a similar logic but generate in "chunks".
+             Game loads -> Spawner does its things, and instead of "moving forward until the map ends" it would move forward
+             until a preset distance. Then whenever the player would be within a defined distance from the Spawner, it would generate the
+             next chunk.
+             */
+
             Debug.Log(safetyCounter);
         }
 

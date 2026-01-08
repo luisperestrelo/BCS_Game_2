@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 3126786496014541658}
   - component: {fileID: 5182678206363235407}
   - component: {fileID: 3207980697904273931}
+  - component: {fileID: -1456537467262757685}
   m_Layer: 0
   m_Name: Snow-Tree-1
   m_TagString: Untagged
@@ -157,3 +158,16 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &-1456537467262757685
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4952305974726482508}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01a383a8836e8414b8e01a4e1a54ff81, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObstacleAddVariation
+  _MaxDepthIntoTheSnowOffset: 1.4
