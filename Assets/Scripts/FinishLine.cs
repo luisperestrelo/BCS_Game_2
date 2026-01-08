@@ -1,27 +1,45 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public class FinishLine : MonoBehaviour
 {
+    [SerializeField] private float _finishDelay = 2.0f;
+    private bool _hasFinished = false; // sinice I have two colliders, I don't want to trigger it twice, especially using coroutines
+
+    
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("Player"))
+        if (!other.CompareTag("Player") || _hasFinished) return;
+
+        _hasFinished = true;
+        Debug.Log("You reached the finish line!");
+        int numberOfScenes = SceneManager.sceneCountInBuildSettings;
+        int nextSceneIndex = SceneManager.GetActiveScene().buildIndex + 1;
+
+        if (nextSceneIndex >= numberOfScenes)
         {
-            Debug.Log("You reached the finish line!");
-            int numberOfScenes = SceneManager.sceneCountInBuildSettings;
-            int nextSceneIndex = SceneManager.GetActiveScene().buildIndex + 1;
-
-            if (nextSceneIndex < numberOfScenes)
-            {
-                SceneManager.LoadScene(nextSceneIndex);
-            }
-            else
-            {
-                Debug.Log("You finished the game");
-            }
-
-
-
+            Debug.Log("You finished the game");
+            return;
         }
+
+        //Doing Coroutine just to try something different than CrashDetector. Also so I don't have to change the sceneIndex variables
+        //                                                                    to class fields
+        StartCoroutine(LoadNextScene(nextSceneIndex, _finishDelay));
+
+    }
+
+    
+    private IEnumerator LoadNextScene(int nextSceneIndex, float finishDelay)
+    {
+        yield return new WaitForSeconds(finishDelay);
+        SceneManager.LoadScene(nextSceneIndex);
+    }
+
+    public static void TestingSomething()
+    {
+        Debug.Log("Hi");
+
     }
 }
+

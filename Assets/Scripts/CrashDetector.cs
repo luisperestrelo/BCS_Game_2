@@ -3,7 +3,8 @@ using UnityEngine.SceneManagement;
 
 public class CrashDetector : MonoBehaviour
 {
-    [SerializeField] Collider2D _headCollider;
+    [SerializeField] private Collider2D _headCollider;
+    [SerializeField] private float _deathDelay = 2.0f;
     //private void OnTriggerEnter2D(Collider2D other)
     //{
     //    if (other.CompareTag("Ground"))
@@ -19,12 +20,17 @@ public class CrashDetector : MonoBehaviour
             if (other.otherCollider == _headCollider)
             {
                 Debug.Log("hit my head and died :(");
-                SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+                FinishLine.TestingSomething();
+                Invoke(nameof(ReloadScene), _deathDelay);
+                
             }
 
         }
         
     }
 
-
+    private void ReloadScene()
+    {
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
 }
