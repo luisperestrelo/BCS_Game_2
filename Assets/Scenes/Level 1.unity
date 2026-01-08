@@ -770,7 +770,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   torqueAmount: 10
-  jumpForce: 25
+  jumpForce: 35
 --- !u!114 &342248744
 MonoBehaviour:
   m_ObjectHideFlags: 0

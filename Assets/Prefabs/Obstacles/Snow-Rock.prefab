@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 5231233993955251777}
   - component: {fileID: 5802623970375924523}
   - component: {fileID: 7451691036015013814}
+  - component: {fileID: -3013546003077723790}
   m_Layer: 0
   m_Name: Snow-Rock
   m_TagString: Untagged
@@ -127,8 +128,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Size: {x: 4.14, y: 2.44}
+  m_Offset: {x: -0.008613834, y: -0.06667162}
+  m_Size: {x: 7.2258296, y: 3.6698818}
   m_Direction: 1
 --- !u!50 &7451691036015013814
 Rigidbody2D:
@@ -157,3 +158,15 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &-3013546003077723790
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7478761950253928778}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01a383a8836e8414b8e01a4e1a54ff81, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RockVariation
